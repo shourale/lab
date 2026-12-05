@@ -1,3 +1,7 @@
+// Практическая работа №18. Задание 1.
+// Продемонстрировать возникновение ArithmeticException при делении на ноль и обработать его с
+// помощью try/catch.
+
 package block_4.Practice18.Task_1;
 
 public class Exception1 {

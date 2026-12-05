@@ -1,3 +1,6 @@
+// Практическая работа №18. Задание 6.
+// Передать исключение из getDetails в вызывающий метод printMessage и обработать его там.
+
 package block_4.Practice18.Task_6;
 
 public class ThrowsDemo {

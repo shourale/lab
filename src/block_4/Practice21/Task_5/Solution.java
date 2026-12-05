@@ -1,3 +1,6 @@
+// Практическая работа №21. Задание 5.
+// Реализовать обобщенные методы создания и заполнения коллекций ArrayList, HashSet и HashMap.
+
 package block_4.Practice21.Task_5;
 
 import java.util.ArrayList;

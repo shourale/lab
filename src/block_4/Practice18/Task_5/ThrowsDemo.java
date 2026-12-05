@@ -1,3 +1,7 @@
+// Практическая работа №18. Задание 5.
+// Использовать throw для генерации NullPointerException при передаче null в getDetails и
+// обработать исключение.
+
 package block_4.Practice18.Task_5;
 
 public class ThrowsDemo {

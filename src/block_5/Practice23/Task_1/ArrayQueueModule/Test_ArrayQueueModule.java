@@ -1,3 +1,8 @@
+// Практическая работа №23. Задание 1.
+// Реализовать циклическую очередь на массиве в трех вариантах: ArrayQueue, ArrayQueueADT и
+// ArrayQueueModule. Реализовать enqueue, dequeue, element, size, isEmpty и clear, описать
+// инвариант, предусловия и постусловия и проверить работу очереди. Вариант: ArrayQueueModule.
+
 package block_5.Practice23.Task_1.ArrayQueueModule;
 
 public class Test_ArrayQueueModule {
