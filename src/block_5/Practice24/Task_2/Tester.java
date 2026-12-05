@@ -1,0 +1,13 @@
+package block_5.Practice24.Task_2;
+
+public class Tester {
+    public static void main(String[] args) {
+        AbstractChairFactory factory = new ChairFactory();
+        Client client = new Client();
+
+        client.Sit(factory.createVictorianChair());
+        client.Sit(factory.createFunctionalChair());
+        client.Sit(factory.createMagicChair());
+    }
+}
+
